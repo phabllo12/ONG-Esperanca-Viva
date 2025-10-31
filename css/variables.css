@@ -1,0 +1,32 @@
+:root {
+  /* Paleta Roxo + Branco */
+  --cor-primaria: #8E2DE2;       /* Roxo neon */
+  --cor-secundaria: #4A00E0;     /* Roxo escuro */
+  --cor-destaque: #FFFFFF;       /* Branco neon */
+  --cor-sucesso: #00FFA3;        /* Verde neon opcional */
+  --cor-neutra-clara: #1B0A3D;   /* Fundo roxo escuro */
+  --cor-neutra-escura: #FFFFFF;  /* Texto branco */
+
+  /* Tipografia */
+  --fonte-primaria: 'Poppins', sans-serif;
+  --fonte-secundaria: 'Open Sans', sans-serif;
+
+  /* Tamanhos de fonte */
+  --texto-grande: 2.8rem;
+  --texto-medio: 1.5rem;
+  --texto-normal: 1rem;
+  --texto-pequeno: 0.875rem;
+  --texto-mini: 0.75rem;
+
+  /* Espaçamento modular */
+  --espaco-1: 8px;
+  --espaco-2: 16px;
+  --espaco-3: 24px;
+  --espaco-4: 32px;
+  --espaco-5: 48px;
+  --espaco-6: 64px;
+
+  /* Sombras e bordas */
+  --sombra-card: 0 0 20px rgba(142,45,226,0.7);
+  --raio-borda: 16px;
+}
